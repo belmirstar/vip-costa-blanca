@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://belmirstar.github.io/vip-costa-blanca/sitemap.xml
